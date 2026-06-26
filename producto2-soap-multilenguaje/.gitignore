@@ -1,0 +1,16 @@
+node_modules/
+vendor/
+target/
+bin/
+obj/
+*.class
+*.o
+*.out
+*.exe
+*.log
+*.tmp
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
